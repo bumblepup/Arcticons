@@ -1,42 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <resources>
 
-    <!-- Astro Loop -->
-    <item component="ComponentInfo{com.astroloop.game/com.astroloop.game.MainActivity}" drawable="astro_loop" />
-
-    <!-- Atrium -->
-    <item component="ComponentInfo{app.atrium/app.atrium.MainActivity}" drawable="atrium" />
-
-    <!-- Colorgram -->
-    <item component="ComponentInfo{com.sidhant.colorgram/com.sidhant.colorgram.MainActivity}" drawable="colorgram" />
-
-    <!-- Consumers Energy -->
-    <item component="ComponentInfo{com.cmsenergy.mobile.utility/com.ce.apollo.screens.landing.LandingActivity}" drawable="consumers_energy" />
-
-    <!-- Cosmovisor -->
-    <item component="ComponentInfo{net.millaguie.cosmovisor/net.millaguie.cosmovisor.MainActivity}" drawable="cosmovisor" />
-
-    <!-- FollowMyHealth -->
-    <item component="ComponentInfo{com.jardogs.fmhmobile/com.jardogs.fmhmobile.library.activities.EntryPointActivity}" drawable="followmyhealth" />
-
-    <!-- Nerdsteam -->
-    <item component="ComponentInfo{com.github.khanshoaib3.nerdsteam/com.github.khanshoaib3.nerdsteam.MainActivity}" drawable="nerdsteam" />
-
-    <!-- Nonius -->
-    <item component="ComponentInfo{dev.kaleve.nonius/dev.kaleve.nonius.MainActivity}" drawable="nonius" />
-
-    <!-- Path -->
-    <item component="ComponentInfo{com.sidhant.path/com.sidhant.path.MainActivity}" drawable="path" />
-
-    <!-- Screw Jam -->
-    <item component="ComponentInfo{com.sidhant.screwjam/com.sidhant.screwjam.MainActivity}" drawable="screw_jam" />
-
-    <!-- Strawberry -->
-    <item component="ComponentInfo{straw.berry/straw.berry.MainActivity}" drawable="strawberry" />
-
-    <!-- TeXslate -->
-    <item component="ComponentInfo{de.bgg_home.texslate/de.bgg_home.texslate.MainActivity}" drawable="texslate" />
-
 	<!-- Koan -->
 	<item component="ComponentInfo{dev.nerzouille.koan/dev.nerzouille.koan.MainActivity}" drawable="koan" />
 
@@ -114,6 +78,42 @@
 
 	<!-- mySympany -->
 	<item component="ComponentInfo{ch.sympany.clientportal/ch.sympany.clientportal.MainActivity}" drawable="mysympany" />
+
+    <!-- Astro Loop -->
+    <item component="ComponentInfo{com.astroloop.game/com.astroloop.game.MainActivity}" drawable="astro_loop" />
+
+    <!-- Atrium -->
+    <item component="ComponentInfo{app.atrium/app.atrium.MainActivity}" drawable="atrium" />
+
+    <!-- Colorgram -->
+    <item component="ComponentInfo{com.sidhant.colorgram/com.sidhant.colorgram.MainActivity}" drawable="colorgram" />
+
+    <!-- Consumers Energy -->
+    <item component="ComponentInfo{com.cmsenergy.mobile.utility/com.ce.apollo.screens.landing.LandingActivity}" drawable="consumers_energy" />
+
+    <!-- Cosmovisor -->
+    <item component="ComponentInfo{net.millaguie.cosmovisor/net.millaguie.cosmovisor.MainActivity}" drawable="cosmovisor" />
+
+    <!-- FollowMyHealth -->
+    <item component="ComponentInfo{com.jardogs.fmhmobile/com.jardogs.fmhmobile.library.activities.EntryPointActivity}" drawable="followmyhealth" />
+
+    <!-- Nerdsteam -->
+    <item component="ComponentInfo{com.github.khanshoaib3.nerdsteam/com.github.khanshoaib3.nerdsteam.MainActivity}" drawable="nerdsteam" />
+
+    <!-- Nonius -->
+    <item component="ComponentInfo{dev.kaleve.nonius/dev.kaleve.nonius.MainActivity}" drawable="nonius" />
+
+    <!-- Path -->
+    <item component="ComponentInfo{com.sidhant.path/com.sidhant.path.MainActivity}" drawable="path" />
+
+    <!-- Screw Jam -->
+    <item component="ComponentInfo{com.sidhant.screwjam/com.sidhant.screwjam.MainActivity}" drawable="screw_jam" />
+
+    <!-- Strawberry -->
+    <item component="ComponentInfo{straw.berry/straw.berry.MainActivity}" drawable="strawberry" />
+
+    <!-- TeXslate -->
+    <item component="ComponentInfo{de.bgg_home.texslate/de.bgg_home.texslate.MainActivity}" drawable="texslate" />
 
 	<!-- NZZ E-Paper -->
 	<item component="ComponentInfo{ch.nzz.epaper/com.epaper.MainActivity}" drawable="nzz_e_paper" />
